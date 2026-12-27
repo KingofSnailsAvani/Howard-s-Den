@@ -29,6 +29,8 @@ Howard’s Mansion 4.7 (build 33) follows physical confirmation of the fitted fl
 
 Howard’s Mansion 4.8 (build 34) expands the health overview, adds an original photorealistic conservatory illustration, transparent resizable clock and city-based weather widgets, 78 non-repeating practical task ideas filtered by energy, and task-aware rescue prompts. Existing private habit and health stores and 3D scene assets are unchanged. Actual mobile Chromium workflows and existing behavioral checks passed; public weather response fields were verified. Both original APK signing identity and paired release notices were verified. Physical installation and new widget checks are pending.
 
+Howard’s Mansion 4.9 (build 35) introduces a visibly redesigned cinematic home entrance, original photorealistic stained-glass fantasy artwork, a completion ring based on actual tasks, accessible quick actions and illustrated room portals, and an updated Today layout. Four mobile/tablet widths and actual navigation tests passed; previous health and task behavior remains tested. Original signing identity and private paired update notice verified; device feedback is pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
