@@ -21,6 +21,8 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The subse
 
 Howard’s Mansion 4.4 (build 30) is an independently compiled, unsigned candidate. It adds in-place habit/task editing and a recorded history view. It retains stable IDs and prior records; protected artwork and native libraries are unchanged. The 55 existing component assertions, 16 new behavior assertions and a synthetic DOM workflow passed. Signing and actual device testing remain pending; 4.3 remains the latest signed release.
 
+Howard’s Mansion 4.5 (build 31) retains 4.4 and adds a widget outfit correction: the standard launcher widgets use a bounded thumbnail of the actual dressed 3D model, not a separate flat wardrobe composite. Widget provider, portrait-cache, capture-schedule and existing widget behavior checks passed against synthetic interfaces. Physical scene rendering is confirmed; actual widget appearance and signing of the candidate remain pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
