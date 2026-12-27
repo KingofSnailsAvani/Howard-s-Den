@@ -25,7 +25,7 @@ Howard’s Mansion 4.5 (build 31) retains 4.4 and adds a widget outfit correctio
 
 Howard’s Mansion 4.6 (build 32) corrects the separate floating companion and wardrobe preview identified in the physical screenshot. The actual bundled dressed WebGL model rendered a transparent fitted portrait and refreshed it when a different outfit was selected. The floating companion uses that model portrait and lightweight motion; full animated 3D remains inside the app. Original APK signing identity, private release and in-place installation were verified. Physical widget appearance and saved-data checks remain pending.
 
-Howard’s Mansion 4.7 (build 33) follows physical confirmation of the fitted floating outfit. It captures the genuine dressed 3D model in eleven 512-pixel transparent poses (idle and ten gait frames), retains one common crop, animates actual limb poses during movement, and uses lightweight native playback without background WebGL. The bundled scene and native cache tests passed; original signing identity and private paired update listing were verified. Physical installation and motion quality remain pending.
+Howard’s Mansion 4.7 (build 33) follows physical confirmation of the fitted floating outfit. It captures the genuine dressed 3D model in eleven 512-pixel transparent poses (idle and ten gait frames), retains one common crop, animates actual limb poses during movement, and uses lightweight native playback without background WebGL. The bundled scene and native cache tests passed; original signing identity and private paired update listing were verified. The intended Android package reports 4.7 installed; physical motion quality and saved-data checks remain pending.
 
 ## Release requirements
 
