@@ -19,6 +19,8 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The subse
 
 77 independent behavioral tests/assertions passed across feature candidates, including the read-only routine projection and local-only migration verification. These are component checks, not device or full-app tests.
 
+Howard’s Mansion 4.4 (build 30) is an independently compiled, unsigned candidate. It adds in-place habit/task editing and a recorded history view. It retains stable IDs and prior records; protected artwork and native libraries are unchanged. The 55 existing component assertions, 16 new behavior assertions and a synthetic DOM workflow passed. Signing and actual device testing remain pending; 4.3 remains the latest signed release.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
