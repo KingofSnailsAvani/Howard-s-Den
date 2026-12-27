@@ -14,10 +14,10 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The exist
 | ADHD rescue mode, tiny steps, focus and pause/resume | Candidate tested |
 | Existing app integration of four initial features | Complete |
 | Signed in-place release and device verification | Installation confirmed; saved-data check pending |
-| Shared routine ownership and duplicate prevention | Read-only projection candidate tested; migration pending |
-| Realistic fantasy companion artwork and widgets | In progress; rendering and widget checks pending |
+| Shared routine ownership and duplicate prevention | Read-only projection and local verification candidates tested; migration pending |
+| Realistic fantasy companion artwork and widgets | Graphics recovery build 4.2.1 available; device performance and widget checks pending |
 
-67 independent behavioral tests/assertions passed across the feature candidates, including the read-only routine projection. These are component checks, not device or full-app tests.
+77 independent behavioral tests/assertions passed across feature candidates, including the read-only routine projection and local-only migration verification. These are component checks, not device or full-app tests.
 
 ## Release requirements
 
