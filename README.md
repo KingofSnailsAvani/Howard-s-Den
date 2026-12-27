@@ -27,6 +27,8 @@ Howard’s Mansion 4.6 (build 32) corrects the separate floating companion and w
 
 Howard’s Mansion 4.7 (build 33) follows physical confirmation of the fitted floating outfit. It captures the genuine dressed 3D model in eleven 512-pixel transparent poses (idle and ten gait frames), retains one common crop, animates actual limb poses during movement, and uses lightweight native playback without background WebGL. The bundled scene and native cache tests passed; original signing identity and private paired update listing were verified. The intended Android package reports 4.7 installed; physical motion quality and saved-data checks remain pending.
 
+Howard’s Mansion 4.8 (build 34) expands the health overview, adds an original photorealistic conservatory illustration, transparent resizable clock and city-based weather widgets, 78 non-repeating practical task ideas filtered by energy, and task-aware rescue prompts. Existing private habit and health stores and 3D scene assets are unchanged. Actual mobile Chromium workflows and existing behavioral checks passed; public weather response fields were verified. Both original APK signing identity and paired release notices were verified. Physical installation and new widget checks are pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
