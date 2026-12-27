@@ -14,10 +14,10 @@ The first integration candidate is prepared and tested independently of the Andr
 | ADHD rescue mode, tiny steps, focus and pause/resume | Candidate tested |
 | Existing app integration and migration | In progress |
 | Signed in-place release and device verification | Pending |
-| Shared routine ownership and duplicate prevention | Planned |
+| Shared routine ownership and duplicate prevention | Read-only projection candidate tested; migration pending |
 | Realistic fantasy companion artwork and widgets | Planned |
 
-55 independent behavioral tests/assertions passed across the four feature candidates. These are component checks, not device or full-app tests.
+67 independent behavioral tests/assertions passed across the feature candidates, including the read-only routine projection. These are component checks, not device or full-app tests.
 
 ## Release requirements
 
