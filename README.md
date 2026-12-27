@@ -13,7 +13,7 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The subse
 | Opt-in health trends and accessible graphs | Candidate tested |
 | ADHD rescue mode, tiny steps, focus and pause/resume | Candidate tested |
 | Existing app integration of four initial features | Complete |
-| Signed in-place release and device verification | 4.1 installed; 4.3 available, device and saved-data verification pending |
+| Signed in-place release and device verification | 4.3 signing identity, package and version upgrade independently verified; device installation and data checks pending |
 | Retire obsolete Home features (revised scope) | 4.3 source verified; old room navigation removed, existing data-store code unchanged |
 | Realistic fantasy companion artwork and widgets | Graphics recovery build 4.2.1 available; device performance and widget checks pending |
 
