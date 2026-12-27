@@ -4,7 +4,7 @@ A fantasy-themed daily companion for habits, personal health tracking, focus, an
 
 ## Development checkpoint — 2026-12-27
 
-Howard’s Mansion 4.1 integrates the initial four feature candidates. The subsequent 4.3 release retires the obsolete Home features and adds permanent Updates navigation without changing the existing data-store code. The existing development build reports 55 component checks passed; a device receipt confirms 4.1 installed. Saved-data preservation and actual rendering performance still require device verification.
+Howard’s Mansion 4.1 integrates the initial four feature candidates. The subsequent 4.3 release retires the obsolete Home features and adds permanent Updates navigation without changing the existing data-store code. The existing development build reports 55 component checks passed; a fresh device receipt confirms 4.3 installed. Saved-data preservation and actual rendering performance still require device verification.
 
 | Feature | State |
 |---|---|
@@ -13,7 +13,7 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The subse
 | Opt-in health trends and accessible graphs | Candidate tested |
 | ADHD rescue mode, tiny steps, focus and pause/resume | Candidate tested |
 | Existing app integration of four initial features | Complete |
-| Signed in-place release and device verification | 4.3 signing identity, package and version upgrade independently verified; device installation and data checks pending |
+| Signed in-place release and device verification | 4.3 signing identity, package, version upgrade and installation independently verified; device data checks pending |
 | Retire obsolete Home features (revised scope) | 4.3 source verified; old room navigation removed, existing data-store code unchanged |
 | Realistic fantasy companion artwork and widgets | Graphics recovery build 4.2.1 available; device performance and widget checks pending |
 
