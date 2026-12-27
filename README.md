@@ -23,6 +23,8 @@ Howard’s Mansion 4.4 (build 30) is an independently compiled, unsigned candida
 
 Howard’s Mansion 4.5 (build 31) retains 4.4 and adds a widget outfit correction: the standard launcher widgets use a bounded thumbnail of the actual dressed 3D model, not a separate flat wardrobe composite. Widget provider, portrait-cache, capture-schedule and existing widget behavior checks passed against synthetic interfaces. 4.5 is signed with the original certificate and installed on the intended Android package. Physical scene rendering is confirmed; the user reports the widget appearance still requires correction. Device saved-data verification remains open.
 
+Howard’s Mansion 4.6 (build 32) corrects the separate floating companion and wardrobe preview identified in the physical screenshot. The actual bundled dressed WebGL model rendered a transparent fitted portrait and refreshed it when a different outfit was selected. The floating companion uses that model portrait and lightweight motion; full animated 3D remains inside the app. Original APK signing identity and private release were verified. Installation and physical widget appearance remain pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
