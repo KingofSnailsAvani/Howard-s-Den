@@ -19,9 +19,9 @@ Howard’s Mansion 4.1 integrates the initial four feature candidates. The subse
 
 77 independent behavioral tests/assertions passed across feature candidates, including the read-only routine projection and local-only migration verification. These are component checks, not device or full-app tests.
 
-Howard’s Mansion 4.4 (build 30) is an independently compiled, unsigned candidate. It adds in-place habit/task editing and a recorded history view. It retains stable IDs and prior records; protected artwork and native libraries are unchanged. The 55 existing component assertions, 16 new behavior assertions and a synthetic DOM workflow passed. Signing and actual device testing remain pending; 4.3 remains the latest signed release.
+Howard’s Mansion 4.4 (build 30) is an independently compiled, unsigned candidate. It adds in-place habit/task editing and a recorded history view. It retains stable IDs and prior records; protected artwork and native libraries are unchanged. The 55 existing component assertions, 16 new behavior assertions and a synthetic DOM workflow passed. 4.4 was superseded by the signed 4.5 release.
 
-Howard’s Mansion 4.5 (build 31) retains 4.4 and adds a widget outfit correction: the standard launcher widgets use a bounded thumbnail of the actual dressed 3D model, not a separate flat wardrobe composite. Widget provider, portrait-cache, capture-schedule and existing widget behavior checks passed against synthetic interfaces. Physical scene rendering is confirmed; actual widget appearance and signing of the candidate remain pending.
+Howard’s Mansion 4.5 (build 31) retains 4.4 and adds a widget outfit correction: the standard launcher widgets use a bounded thumbnail of the actual dressed 3D model, not a separate flat wardrobe composite. Widget provider, portrait-cache, capture-schedule and existing widget behavior checks passed against synthetic interfaces. 4.5 is signed with the original certificate and installed on the intended Android package. Physical scene rendering is confirmed; the user reports the widget appearance still requires correction. Device saved-data verification remains open.
 
 ## Release requirements
 
