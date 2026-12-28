@@ -51,7 +51,7 @@ The revised raccoon has a tapered, moving neck, a continuous fur transition and 
 
 Build 42 uses the existing package and signing certificate. Mobile Chromium tests at 320, 360 and 412 pixels exercised the screens extracted from the signed APK. Checks covered ordering tasks by time of day, dismissing and restoring task-specific first steps, comparing logged days across equal time periods, and saving or editing optional local reflections. The previous idea deck, native journal and data formats remain available.
 
-The forest now has a winding trail, layered terrain and interactive lanterns. WebGL tests verified that Howard reaches the lamp before the lighting changes and walks to the gate before requesting the garden. The Android host was simulated. The original signed build 42 was published through the private paired channel. Its downloaded bytes, package identity, Android signature and signed notice passed verification. Device installation of build 42, record retention, widget refresh, performance and visual acceptance remain open.
+The forest now has a winding trail, layered terrain and interactive lanterns. WebGL tests verified that Howard reaches the lamp before the lighting changes and walks to the gate before requesting the garden. The Android host was simulated. The original signed build 42 was published through the private paired channel. Its downloaded bytes, package identity, Android signature and signed notice passed verification. In-place installation of build 42 is now independently verified by the target Android device receipt. Record retention, widget refresh, actual performance and visual acceptance remain open.
 
 ## Release requirements
 
