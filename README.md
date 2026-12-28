@@ -41,17 +41,17 @@ Howard’s Mansion 4.13 (build 39) replaces the rough avatar face and hair primi
 
 Howard’s Mansion 4.14 (build 40) implements real modeled Grand Hall and Velvet Bedchamber, doorway navigation, positive mini-companion interactions, grid placement previews with undo/redo and duplicate, two artist-authored task-star reward furnishings, upright mini-pet textures, compact live customization docks, expanded fitted wardrobe and human appearance options. Original Howard model, native records and original signing identity preserved. Actual browser interaction and HD gait capture tests passed; in-place device installation confirmed. Optional offline Kokoro GGUF voice uses an isolated ARM64 native speech runtime and two opt-in verified model downloads. Actual computer synthesis and Android compile/dependency checks passed; physical Android playback remains pending.
 
-Howard’s Mansion 4.15 (build 41) is signed with the original Android certificate. The private backup passed a byte-for-byte readback and signature check. The private paired update and its signed notice passed readback. Physical installation remains pending.
+Howard’s Mansion 4.15 (build 41) is signed with the original Android certificate. The private backup passed a byte-for-byte readback and signature check. The private paired update and its signed notice passed readback. A device receipt confirmed installation of build 41.
 
 All eight modeled areas passed mobile-sized WebGL checks. Howard and the human avatar can climb the Grand Hall stairs, follow routes around furniture and walk to doorways. The five textured 3D companions passed selection, following and removal checks. The kitten uses a skeletal gait and the moth has animated wings. The drake, owl and fox use static meshes that follow Howard.
 
 The revised raccoon has a tapered, moving neck, a continuous fur transition and spiral eyes. Bare and dressed views passed front, side and orbit checks. Style can restore the original model. Tests also covered wardrobe changes, 11 distinct high-resolution movement frames, widget caching, local save recovery and lossless packaging of the offline speech model. Phone performance, saved selections, existing records, widget refresh and voice playback still need device checks.
 
-### Howard’s Mansion 4.16 · private candidate
+### Howard’s Mansion 4.16 · private release
 
 Build 42 uses the existing package and signing certificate. Mobile Chromium tests at 320, 360 and 412 pixels exercised the screens extracted from the signed APK. Checks covered ordering tasks by time of day, dismissing and restoring task-specific first steps, comparing logged days across equal time periods, and saving or editing optional local reflections. The previous idea deck, native journal and data formats remain available.
 
-The forest now has a winding trail, layered terrain and interactive lanterns. WebGL tests verified that Howard reaches the lamp before the lighting changes and walks to the gate before requesting the garden. The Android host was simulated. The candidate remains outside the paired feed. Physical upgrade, record retention, widget refresh, performance and visual acceptance are open.
+The forest now has a winding trail, layered terrain and interactive lanterns. WebGL tests verified that Howard reaches the lamp before the lighting changes and walks to the gate before requesting the garden. The Android host was simulated. The original signed build 42 was published through the private paired channel. Its downloaded bytes, package identity, Android signature and signed notice passed verification. Device installation of build 42, record retention, widget refresh, performance and visual acceptance remain open.
 
 ## Release requirements
 
