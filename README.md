@@ -31,6 +31,12 @@ Howard’s Mansion 4.8 (build 34) expands the health overview, adds an original 
 
 Howard’s Mansion 4.9 (build 35) introduces a visibly redesigned cinematic home entrance, original photorealistic stained-glass fantasy artwork, a completion ring based on actual tasks, accessible quick actions and illustrated room portals, and an updated Today layout. Four mobile/tablet widths and actual navigation tests passed; previous health and task behavior remains tested. Original signing identity and private paired update notice verified; device feedback is pending.
 
+Howard’s Mansion 4.10 (build 36) adds five photo-backed interactive rooms to the existing fully modeled library and three interchangeable illustrated mini-pet companions. The same real 3D Howard explores each room, and actual WebGL room actions/floor touches and mini-pet selection were tested. Native room/companion preferences remain local.
+
+Howard’s Mansion 4.11 (build 37) adds twelve fitted articulated wardrobe pieces to a separate Blender model, themed looks, expanded swatches and four saved look slots; original Howard geometry unchanged. Eleven actual HD gait captures and live wardrobe combinations passed. Installation was verified.
+
+Howard’s Mansion 4.12 (build 38) adds a customizable stylized 3D human avatar with movement and companion interactions, room-specific movable/recolorable 3D furnishings and lighting, an outdoor garden and forest with individually persisted plots, and a non-destructive compatible-v1 daily-record recovery. Real WebGL integration and synthetic Java/native-store tests passed, including exact original-byte backup and stale/failed writes leaving data intact. Original artwork, rigs, data format and signer retained; device verification pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
