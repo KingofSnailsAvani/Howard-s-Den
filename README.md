@@ -41,6 +41,8 @@ Howard’s Mansion 4.13 (build 39) replaces the rough avatar face and hair primi
 
 Howard’s Mansion 4.14 (build 40) implements real modeled Grand Hall and Velvet Bedchamber, doorway navigation, positive mini-companion interactions, grid placement previews with undo/redo and duplicate, two artist-authored task-star reward furnishings, upright mini-pet textures, compact live customization docks, expanded fitted wardrobe and human appearance options. Original Howard model, native records and original signing identity preserved. Actual browser interaction and HD gait capture tests passed; in-place device installation confirmed. Optional offline Kokoro GGUF voice uses an isolated ARM64 native speech runtime and two opt-in verified model downloads. Actual computer synthesis and Android compile/dependency checks passed; physical Android playback remains pending.
 
+Howard’s Mansion 4.15 is a cost-free development candidate, not yet released. Space navigation now supports collision-aware routes, usable stairs, upper landings, human and companion following, and doorway transitions. Additional fully modeled conservatory, kitchen, observatory, garden and woodland modules passed isolated WebGL checks. Five authentic textured mini-companion meshes passed mobile-sized rendering, upright orientation, selection, following and disposal tests; the kitten has a skeletal gait and the moth an animated wing morph. The new realistic raccoon head/body fit is a private visual candidate and not yet approved. Integration, signing, paired release and physical-device verification are pending. No paid credits were consumed.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
