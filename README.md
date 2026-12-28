@@ -53,6 +53,12 @@ Build 42 uses the existing package and signing certificate. Mobile Chromium test
 
 The forest now has a winding trail, layered terrain and interactive lanterns. WebGL tests verified that Howard reaches the lamp before the lighting changes and walks to the gate before requesting the garden. The Android host was simulated. The original signed build 42 was published through the private paired channel. Its downloaded bytes, package identity, Android signature and signed notice passed verification. In-place installation of build 42 is now independently verified by the target Android device receipt. Record retention, widget refresh, actual performance and visual acceptance remain open.
 
+### Howard’s Mansion 4.22 · signed candidate
+
+Build 48 keeps the existing package, signing certificate and saved appearance format. In mobile Chromium, the player rendered with four outfits and eight hairstyles. Tests covered movement, the camera, calling Howard, hiding the player and restoring an edited profile. The WebGL wardrobe produced eleven distinct transparent frames and regenerated them after a style change.
+
+Android framework tests with Robolectric and native graphics verified that the undocked companion uses the original animated sprite while the HD frames load. Tests also covered recovery after a wardrobe change and loading all twelve player models from the APK. Delivery through the paired update channel, installation and visual acceptance on a physical phone remain open.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
