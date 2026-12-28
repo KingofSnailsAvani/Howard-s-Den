@@ -39,6 +39,8 @@ Howard’s Mansion 4.12 (build 38) adds a customizable stylized 3D human avatar 
 
 Howard’s Mansion 4.13 (build 39) replaces the rough avatar face and hair primitives with CC0 artist-created human topology, UV textures and fitted hair, adds original embroidered velvet garment textures with color variants, generated botanical artwork for lightweight vegetation cards, and photographic furniture and soil materials. Actual WebGL avatar customization, room decoration, garden growth and persistence, movement, and safe daily-record recovery regression tests passed. APK signing identity, original Howard assets, native data code and paired release notice verified. Physical appearance and private record status remain pending.
 
+Howard’s Mansion 4.14 (build 40) implements real modeled Grand Hall and Velvet Bedchamber, doorway navigation, positive mini-companion interactions, grid placement previews with undo/redo and duplicate, two artist-authored task-star reward furnishings, upright mini-pet textures, compact live customization docks, expanded fitted wardrobe and human appearance options. Original Howard model, native records and original signing identity preserved. Actual browser interaction and HD gait capture tests passed; in-place device installation confirmed. Optional offline Kokoro GGUF voice uses an isolated ARM64 native speech runtime and two opt-in verified model downloads. Actual computer synthesis and Android compile/dependency checks passed; physical Android playback remains pending.
+
 ## Release requirements
 
 - Preserve the existing Android package identity, signing certificate and saved data.
